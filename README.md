@@ -21,7 +21,9 @@ SourDeck turns Ekşi Sözlük into a personal reading workspace. Keep several to
 ## Download
 
 <p>
-  <img src="assets/store-badges/mac-en.svg" width="280" height="88" alt="Mac App Store — Coming soon. macOS, Apple Silicon and Intel.">
+  <a href="https://apps.apple.com/app/sourdeck/id6832088883?mt=12">
+    <img src="assets/store-badges/mac-en.svg" width="280" height="88" alt="Mac App Store — Download now. macOS, Apple Silicon and Intel.">
+  </a>
   &nbsp;
   <a href="https://apps.microsoft.com/detail/9n1q7lxcbn5s">
     <img src="assets/store-badges/windows-en.svg" width="280" height="88" alt="Microsoft Store — Download now. Windows x64.">

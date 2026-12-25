@@ -21,7 +21,9 @@ SourDeck, Ekşi Sözlük’ü kişisel bir okuma alanına dönüştürür. Birde
 ## İndir
 
 <p>
-  <img src="assets/store-badges/mac-tr.svg" width="280" height="88" alt="Mac App Store — Yakında. macOS, Apple Silicon ve Intel.">
+  <a href="https://apps.apple.com/app/sourdeck/id6832088883?mt=12">
+    <img src="assets/store-badges/mac-tr.svg" width="280" height="88" alt="Mac App Store — Hemen indir. macOS, Apple Silicon ve Intel.">
+  </a>
   &nbsp;
   <a href="https://apps.microsoft.com/detail/9n1q7lxcbn5s">
     <img src="assets/store-badges/windows-tr.svg" width="280" height="88" alt="Microsoft Store — Hemen indir. Windows x64.">
